@@ -16,9 +16,7 @@ I build reliable backend systems, full-stack web applications, and containerized
 | Project | Role & Impact | Stack |
 | :--- | :--- | :--- |
 | **[goledger](https://github.com/talooyweka-source/goledger)** | **Creator** — Single-binary, double-entry financial ledger with ACID-compliant postings, reversals, and an embedded web UI | `Go` `SQLite` `REST API` |
-| **[biashara-float](https://github.com/talooyweka-source/biashara-float)** | **Creator** — Working capital and liquidity management platform built for Kenyan mobile money agents | `Go` `TypeScript` `React` |
-| **[Collab Repo 1](https://github.com/ORG/REPO-1)** | **Core Contributor** — *(1-sentence summary of the architecture or feature you built)* | `Go` `PostgreSQL` |
-| **[Collab Repo 2](https://github.com/ORG/REPO-2)** | **Core Contributor** — *(1-sentence summary of the architecture or feature you built)* | `TypeScript` `React` |
+| **[biashara-float](https://github.com/talooyweka-source/biashara-float)** | **Creator** — Working capital and liquidity management platform built for Kenyan mobile money agents | `Go` `TypeScript` `React` 
 | **[Banking-Management-System](https://github.com/talooyweka-source/Banking-Management-System)** | **Creator** — Role-based access control (RBAC), transaction processing, and financial reporting service | `Go` `SQL` |
 | **[zone01-portfolio](https://github.com/talooyweka-source/zone01-portfolio)** | **Creator** — Consolidated Zone01 engineering curriculum: full-stack web forum, graph/sorting algorithms, and Dockerized services | `Go` `Docker` `SQLite` |
 
